@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+  background-color: #f5f6fa;
+
+  --brand-red: #b0102a;
+  --brand-red-dark: #8f0d24;
+  --brand-navy: #1f2f6b;
+  --brand-navy-light: #2f4a9b;
+  --brand-sand: #f3ede6;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(circle at 15% 20%, rgba(176, 16, 42, 0.18), transparent 30%),
+    radial-gradient(circle at 85% 10%, rgba(47, 74, 155, 0.20), transparent 32%),
+    linear-gradient(135deg, #eef1f7 0%, #e8ecf5 45%, #f6f7fb 100%);
+}
+
+#root {
+  min-height: 100vh;
+}
